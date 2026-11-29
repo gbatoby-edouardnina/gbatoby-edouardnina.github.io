@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gbatoby-edouardnina.github.io/sitemap.xml
