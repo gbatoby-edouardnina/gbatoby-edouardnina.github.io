@@ -167,3 +167,18 @@ h3.sub{font-size:20px;margin:10px 0 12px}
 /* menu simple des pages annexes : toujours visible, même sur mobile */
 .js .nav nav.static{position:static;visibility:visible;opacity:1;transform:none;flex-direction:row;padding:0;background:none;border:0;box-shadow:none;width:auto;margin-top:0}
 .js .nav nav.static a{border:0;padding:0;font-size:14px}
+
+/* ===== Boutique NinaTECH Academy ===== */
+.proj{display:flex;flex-direction:column}
+.proj .buy{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:14px}
+.btn-sm{padding:7px 14px;font-size:14px;border-radius:7px}
+.proj .btn.ghost{color:var(--ink)}
+.academy{margin-top:22px;display:grid;grid-template-columns:1.6fr 1fr;gap:20px;align-items:center;
+  background:linear-gradient(135deg,var(--surface),var(--bg));border-left:4px solid var(--orange)}
+.academy h3{font-size:20px}
+.academy .pt{font:600 11px "JetBrains Mono",monospace;color:var(--cyan);letter-spacing:.12em;text-transform:uppercase;margin:0 0 8px}
+.academy-cta{display:flex;flex-direction:column;gap:10px}
+.academy-cta .btn{text-align:center}
+.academy-cta .btn.ghost{color:var(--ink)}
+@media (max-width:760px){.academy{grid-template-columns:1fr}}
+.proj .badge{align-self:flex-start}
