@@ -41,7 +41,7 @@ document.documentElement.className='js';try{var t=localStorage.getItem('theme');
   "@type": "Person",
   "name": "Gbatoby Edouard Nina",
   "url": "https://gbatoby-edouardnina.github.io/",
-  "image": "https://gbatoby-edouardnina.github.io/og-image.png",
+  "image": "https://gbatoby-edouardnina.github.io/photo-profil.jpg",
   "jobTitle": "Administrateur réseau et système, formateur",
   "worksFor": { "@type": "Organization", "name": "AGL · Conakry Terminal" },
   "alumniOf": { "@type": "CollegeOrUniversity", "name": "IST Mamou" },
@@ -59,8 +59,8 @@ document.documentElement.className='js';try{var t=localStorage.getItem('theme');
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap"></noscript>
 <!-- ?v=… : changer ce numéro à chaque mise à jour du CSS/JS pour forcer les navigateurs à recharger -->
-<link rel="stylesheet" href="style.css?v=4">
-<script src="main.js?v=4" defer></script>
+<link rel="stylesheet" href="style.css?v=5">
+<script src="main.js?v=5" defer></script>
 </head>
 <body>
 <a class="skip" href="#top">Aller au contenu</a>
@@ -89,7 +89,11 @@ document.documentElement.className='js';try{var t=localStorage.getItem('theme');
 <main id="top" tabindex="-1">
   <!-- ======================== ACCUEIL ======================== -->
   <section class="hero">
-    <div class="wrap">
+    <div class="wrap hero-grid">
+      <figure class="hero-photo">
+        <img src="photo-profil.jpg" width="640" height="800" alt="Portrait de Gbatoby Edouard Nina" fetchpriority="high">
+      </figure>
+      <div class="hero-text">
       <!-- Texte animé : les phrases tapées sont dans data-phrases (séparées par |). Le texte d'origine reste lu par Google et les lecteurs d'écran. -->
       <p class="kicker" data-phrases="ADMINISTRATEUR RÉSEAU ET SYSTÈMES|SUPPORT N1/N2|FORMATEUR CCNA 200-301|FORTIGATE NSE 4|MIKROTIK · RED HAT · WINDOWS SERVER">ADMINISTRATEUR RÉSEAU ET SYSTÈMES JUNIOR · SUPPORT N1/N2 · FORMATEUR</p>
       <h1>Gbatoby Edouard <span>Nina</span></h1>
@@ -104,6 +108,7 @@ document.documentElement.className='js';try{var t=localStorage.getItem('theme');
         <li><b data-count="500" data-suffix="+">500+</b><span>labs pratiques rédigés</span></li>
         <li><b data-count="5">5</b><span>domaines : réseau, sécurité, Linux, Windows, VoIP</span></li>
       </ul>
+      </div>
     </div>
   </section>
 
